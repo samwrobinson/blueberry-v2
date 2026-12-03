@@ -7,7 +7,7 @@
         <!--Nav Logo-->
         <!--Logo is turned white in the css with a filter on dark mode-->
         <a href="/index" class="cs-logo" aria-label="back to home">
-            <img src="{% getUrl "/assets/images/blueberry-logo.png" | webp %}" alt="logo" width="210" height="29" aria-hidden="true" decoding="async">
+            <img src="{% getUrl "/assets/images/blueberry-logo.png" | resize({width: 160, height: 160}) | webp %}" alt="Blueberry Lake Nordic Center logo" width="160" height="160" aria-hidden="true" decoding="async">
         </a>
         <!--Navigation List-->
         <nav class="cs-nav" role="navigation">

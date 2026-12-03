@@ -847,6 +847,26 @@
   .cs-passes .cs-call-note {
     margin-top: 0.5rem;
   }
+  .cs-passes .cs-alt-price {
+    font-family: "Poppins", sans-serif;
+    font-size: 0.875rem;
+    line-height: 1.5em;
+    margin: 0.75rem 0 0;
+    color: var(--bodyTextColor);
+  }
+  .cs-passes .cs-alt-price a {
+    font-weight: 600;
+    white-space: nowrap;
+    color: var(--headerColor);
+    text-decoration: underline;
+    text-decoration-color: var(--primary);
+    text-decoration-thickness: 2px;
+    text-underline-offset: 3px;
+    text-decoration-skip-ink: none;
+  }
+  .cs-passes .cs-alt-price a:hover {
+    text-decoration-color: var(--headerColor);
+  }
   .cs-passes .cs-sustainer-intro {
     margin-top: 1rem;
     padding-top: 1rem;
@@ -923,10 +943,10 @@
   .cs-passes .cs-card-group {
     grid-template-columns: repeat(2, 1fr);
   }
-  /* 2 columns would leave the third card on its own row */
-  .cs-passes .cs-card-group.cs-three {
-    max-width: 28rem;
-    grid-template-columns: 1fr;
+  .cs-passes .cs-card-group.cs-two {
+    /* matches the intro box width so the edges line up */
+    max-width: 46rem;
+    margin: 0 auto;
   }
   .cs-passes .cs-day-list {
     grid-template-columns: repeat(2, 1fr);
@@ -934,10 +954,6 @@
 }
 /* Desktop - 1024px */
 @media only screen and (min-width: 64rem) {
-  .cs-passes .cs-card-group.cs-three {
-    max-width: 64rem;
-    grid-template-columns: repeat(3, 1fr);
-  }
   .cs-passes .cs-day {
     grid-template-columns: 3fr 2fr;
     gap: 2.5rem;
@@ -949,7 +965,7 @@
 }
 /* 1200px - cards are too narrow for the sustainer button below this */
 @media only screen and (min-width: 75rem) {
-  .cs-passes .cs-card-group:not(.cs-three) {
+  .cs-passes .cs-card-group:not(.cs-two) {
     grid-template-columns: repeat(4, 1fr);
   }
   .cs-passes .cs-item {
