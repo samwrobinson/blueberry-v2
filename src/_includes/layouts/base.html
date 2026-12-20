@@ -5,6 +5,14 @@
     <head>
         <!-- Standard meta tags -->
         <meta charset="UTF-8">
+
+        <!-- Netlify Identity emails link to the homepage, but the login widget only loads on /admin/. Send those links there with their token. -->
+        <script>
+            if (/^#(recovery|invite|confirmation|email_change)_token=/.test(location.hash)) {
+                location.replace("/admin/" + location.hash);
+            }
+        </script>
+
         <meta http-equiv="X-UA-Compatible" content="IE=edge">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <meta name="description" content="{{ description }}">
